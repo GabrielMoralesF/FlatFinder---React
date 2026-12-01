@@ -1,0 +1,173 @@
+html {
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  height: 100%;
+}
+body,
+div#root,
+.App {
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', 'Arial', sans-serif;
+  background: linear-gradient(135deg, #23272a 0%, #181a1b 100%);
+  color: #eaeaea;
+}
+div {
+  
+  --main-content-height: 88%;
+  --max-main-content-height: 80%;
+  --min-main-content-height: 90%;
+}
+div#header {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  height: var(--header-footer-height);
+  max-height: var(--max-header-footer-height);
+  min-height: var(--min-header-footer-height);
+  background: #181a1b;
+  margin: 0;
+  padding: 24px 0 12px 0;
+  color: white;
+  text-align: center;
+  box-shadow: 0 2px 8px #000a;
+}
+div#header nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: inline-flex;
+  gap: 32px;
+}
+div#header nav ul li a,
+div#header nav ul li {
+  color: #eaeaea;
+  text-decoration: none;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: color 0.2s;
+}
+div#header nav ul li a:hover {
+  color: #00aeff;
+}
+
+div#footer > div#footerTitle {
+  margin-top: 0;
+  font-size: 1em;
+  font-weight: 700;
+  color: #00aeff;
+  margin-bottom: 0;
+  padding: 0;
+}
+div#footer > div#links {
+  display: none; 
+}
+div#mainContent {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 100%;
+  height: var(--main-content-height);
+  max-height: var(--max-main-content-height);
+  min-height: var(--min-main-content-height);
+  padding: 24px;
+  margin: 32px auto 0 auto;
+  color: black;
+  background: rgba(30, 34, 38, 0.95);
+  border-radius: 16px;
+  box-shadow: 0 4px 32px #0008;
+  flex: 1 0 auto;
+  margin-bottom: 48px; 
+}
+span.separator {
+  width: 100%;
+  height: 10px;
+  display: block;
+  border-top-width: 1px;
+  border-top-style: dashed;
+}
+div.course {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin-top: 2px;
+  font-size: 14px;
+  box-sizing: border-box;
+  padding: 10px;
+}
+div.course:nth-child(odd) {
+  background-color: #b3cbeb;
+}
+div.course:nth-child(even) {
+  background-color: #1078ff;
+}
+a.italics {
+  font-style: italic;
+  color: #00aeff;
+}
+
+/* Flat cards */
+.MuiCard-root {
+  background: #23272a !important;
+  border-radius: 12px !important;
+  box-shadow: 0 2px 12px #0006 !important;
+  color: #eaeaea !important;
+  transition: transform 0.2s;
+}
+.MuiCard-root:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 8px 24px #000a !important;
+}
+
+.MuiCardMedia-root {
+  border-radius: 12px 12px 0 0 !important;
+  object-fit: cover;
+}
+
+.MuiCardContent-root {
+  padding-bottom: 16px !important;
+}
+
+h4,
+.MuiTypography-h4 {
+  color: #00aeff;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.MuiTextField-root label,
+.MuiTextField-root input,
+.MuiTextField-root .MuiSelect-select {
+  color: #fff !important;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.MuiInputBase-root,
+.MuiOutlinedInput-root {
+  background: #23272a !important;
+  border-radius: 8px !important;
+  border: 1.5px solid #00aeff !important;
+}
+
+.MuiOutlinedInput-notchedOutline {
+  border-color: #00aeff !important;
+}
+
+.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: #fff !important;
+}
+
+.MuiInputLabel-root {
+  color: #fff !important;
+  font-weight: 700;
+}
